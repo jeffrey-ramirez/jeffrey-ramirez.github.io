@@ -129,6 +129,16 @@ body {
   }
 }
 
+/* Theme switch: the new theme is revealed by a circle clipped from the toggle (see ThemeToggle). */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+::view-transition-new(root) {
+  z-index: 2;
+}
+
 /* Small uppercase mono label used for section markers and metadata */
 @utility label {
   font-family: var(--font-geist-mono);
